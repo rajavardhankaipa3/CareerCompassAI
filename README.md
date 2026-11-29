@@ -12,6 +12,11 @@ Developed for the **Build Your Career AI Hackathon 2026**.
 - **Backend API:** https://careercompassai-b5m1.onrender.com/
 - **API Documentation:** https://careercompassai-b5m1.onrender.com/docs
 - **GitHub Repository:** https://github.com/rajavardhankaipa3/CareerCompassAI
+## 🎥 Project Demonstration Video
+
+Watch the live working demonstration of CareerCompass AI, showcasing student assessment, career recommendations, skill gap analysis, AI-powered learning roadmaps, project recommendations and progress tracking.
+
+[▶ Watch Demo Video on Google Drive](https://drive.google.com/file/d/1dBof5NhihQ7o3nDPqrS1V7R3HEiz3RHk/view)
 
 ## 🎯 Problem Statement
 
