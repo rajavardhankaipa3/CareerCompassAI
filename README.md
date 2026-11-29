@@ -1,380 +1,327 @@
-\# CareerCompass AI
+# 🧭 CareerCompass AI
 
+### Discover Your Career. Bridge Your Skill Gaps. Build Your Future.
 
+CareerCompass AI is an AI-powered career development platform that helps students and fresh graduates discover suitable technology career paths, identify skill gaps, and generate personalized learning roadmaps.
 
-\### Discover Your Career. Bridge Your Skill Gaps. Build Your Future.
+Developed for the **Build Your Career AI Hackathon 2026**.
 
+## 🌐 Live Demo
 
+- **Live Application:** https://career-compass-ai-dun.vercel.app/
+- **Backend API:** https://careercompassai-b5m1.onrender.com/
+- **API Documentation:** https://careercompassai-b5m1.onrender.com/docs
+- **GitHub Repository:** https://github.com/rajavardhankaipa3/CareerCompassAI
 
-CareerCompass AI is an AI-powered career development platform designed to help students and fresh graduates identify suitable technology career paths, assess their technical skills, discover skill gaps, and generate personalized learning roadmaps.
+## 🎯 Problem Statement
 
+Students and fresh graduates often face challenges such as:
 
+- Uncertainty about suitable career paths.
+- Limited awareness of industry-relevant technical skills.
+- Difficulty identifying skill gaps.
+- Lack of structured learning roadmaps.
+- Confusion about practical projects and interview preparation.
 
-Built for the \*\*Build Your Career AI Hackathon 2026\*\*.
+CareerCompass AI addresses these challenges through a unified, personalized career guidance platform.
 
+## 💡 Proposed Solution
 
+CareerCompass AI combines a structured skill-matching engine with generative AI to transform student assessments into actionable career development plans.
 
-\## Problem Statement
+The platform analyzes students' existing skills, career interests, educational background, experience level and available learning time to generate personalized recommendations.
 
+## ✨ Key Features
 
+### Student Skill Assessment
 
-Many students struggle to identify suitable career paths, understand industry skill requirements, and create structured learning plans. CareerCompass AI addresses these challenges by combining skill-based career recommendations with generative AI.
+Collects educational background, technical skills, career interests, experience level and learning preferences.
 
+### Career Recommendation Engine
 
+Recommends the top three career paths based on technical skill coverage.
 
-\## Key Features
+### Skill Gap Analysis
 
+Identifies matched skills, missing skills and career readiness based on skill coverage.
 
+### AI-Powered Learning Roadmap
 
-\- \*\*Student Assessment:\*\* Collects education, interests, technical skills, experience level, and learning preferences.
+Generates personalized weekly learning plans with:
 
-\- \*\*Career Recommendations:\*\* Identifies suitable career paths based on existing skills.
+- Learning topics
+- Practical activities
+- Estimated study hours
+- Weekly milestones
+- Priority skills
 
-\- \*\*Skill Gap Analysis:\*\* Identifies matched and missing skills for a selected career.
+### Career Analytics Dashboard
 
-\- \*\*AI Learning Roadmap:\*\* Generates personalized weekly learning plans using Groq AI.
+Displays skill match percentages, career recommendations, skill gaps and learning progress through interactive visualizations.
 
-\- \*\*Career Analytics Dashboard:\*\* Visualizes skill coverage and learning progress.
+### Project Recommendations
 
-\- \*\*Project Recommendations:\*\* Suggests practical projects to develop relevant technical skills.
+Suggests practical projects aligned with the student's selected career and learning requirements.
 
-\- \*\*Interview Preparation:\*\* Provides personalized interview preparation guidance.
+### Interview Preparation
 
-\- \*\*Progress Tracking:\*\* Allows students to mark weekly milestones as completed.
+Provides personalized interview preparation guidance.
 
-\- \*\*Responsive Interface:\*\* Supports desktop and mobile screen layouts.
+### Learning Progress Tracking
 
+Allows students to mark weekly milestones as completed and stores progress in browser LocalStorage.
 
+## 💼 Supported Career Paths
 
-\## Supported Career Paths
-
-
-
-\- Frontend Developer
-
-\- Backend Developer
-
-\- Full Stack Developer
-
-\- Software Developer
-
-\- Data Analyst
-
-\- Data Scientist
-
-\- AI/ML Engineer
-
-\- Cloud Engineer
-
-\- DevOps Engineer
-
-\- Cybersecurity Analyst
-
-
-
-\## Technology Stack
-
-
-
-| Layer | Technology |
-
+| No. | Career Path |
 |---|---|
+| 1 | Frontend Developer |
+| 2 | Backend Developer |
+| 3 | Full Stack Developer |
+| 4 | Software Developer |
+| 5 | Data Analyst |
+| 6 | Data Scientist |
+| 7 | AI/ML Engineer |
+| 8 | Cloud Engineer |
+| 9 | DevOps Engineer |
+| 10 | Cybersecurity Analyst |
 
-| Frontend | React, Vite, JavaScript |
+## 🛠️ Technology Stack
 
+| Component | Technology |
+|---|---|
+| Frontend | React, Vite, JavaScript, CSS |
 | Backend | Python, FastAPI |
-
-| AI Integration | Groq API |
-
-| AI Model | OpenAI GPT-OSS-120B via Groq |
-
-| Visualization | Recharts |
-
+| Generative AI | Groq API |
+| AI Model | OpenAI GPT-OSS-120B |
+| Data Visualization | Recharts |
 | Icons | Lucide React |
-
-| API Communication | Axios, REST APIs |
-
-| Navigation | React Router |
-
+| API Communication | Axios |
+| Routing | React Router |
 | Data Persistence | Browser LocalStorage |
+| Version Control | Git, GitHub |
+| Frontend Hosting | Vercel |
+| Backend Hosting | Render |
 
-| Version Control | Git and GitHub |
+## 🏗️ System Architecture
 
+```text
+Student
+   |
+   v
+React Frontend (Vercel)
+   |
+   | REST API
+   v
+FastAPI Backend (Render)
+   |
+   +-- Career Recommendation Engine
+   |
+   +-- Skill Gap Analysis Engine
+   |
+   +-- Groq AI Integration
+   |
+   v
+Personalized Career Plan
+   |
+   v
+Career Analytics Dashboard
+   |
+   v
+Browser LocalStorage
+```
 
+## ⚙️ Application Workflow
 
-\## System Architecture
+1. Student opens the CareerCompass AI platform.
+2. Student completes the skill assessment.
+3. Backend compares existing skills with career requirements.
+4. Recommendation engine identifies suitable career paths.
+5. Skill gap engine identifies missing technical skills.
+6. Groq AI generates a personalized learning plan.
+7. Dashboard displays career insights, projects and interview guidance.
+8. Student tracks learning progress by completing weekly milestones.
 
+## 📊 Skill Matching Methodology
 
+The recommendation engine calculates skill coverage using the following formula:
 
-Student → React Frontend → FastAPI Backend → Career Recommendation and Skill Analysis Engine → Groq AI → Personalized Career Dashboard
+```text
+Skill Match (%) = (Matched Skills / Required Skills) × 100
+```
 
+Career paths are ranked based on their skill coverage scores.
 
+The score represents coverage of predefined technical skills. It does not represent the probability of receiving a job offer.
 
-\## How It Works
-
-
-
-1\. The student completes a skill assessment.
-
-2\. The recommendation engine compares existing skills against career requirements.
-
-3\. The skill gap engine identifies matched and missing skills.
-
-4\. Groq AI generates a personalized learning roadmap, projects, and interview guidance.
-
-5\. The dashboard presents the results and tracks learning progress.
-
-
-
-\## API Endpoints
-
-
+## 🔌 API Endpoints
 
 | Method | Endpoint | Description |
-
 |---|---|---|
+| GET | / | Backend welcome endpoint |
+| GET | /api/health | Application health check |
+| GET | /api/careers | Retrieve available career paths |
+| POST | /api/recommend | Generate career recommendations |
+| POST | /api/skill-gap | Analyze technical skill gaps |
+| POST | /api/roadmap | Generate personalized AI career plan |
 
-| GET | /api/health | Backend health check |
+## 📂 Project Structure
 
-| GET | /api/careers | Available career paths |
-
-| POST | /api/recommend | Career recommendations |
-
-| POST | /api/skill-gap | Skill gap analysis |
-
-| POST | /api/roadmap | AI-powered career roadmap |
-
-
-
-\## Local Installation
-
-
-
-\### Backend Setup
-
-
-
-```bash
-
-cd backend
-
-python -m venv venv
-
+```text
+CareerCompassAI/
+├── backend/
+│   ├── main.py
+│   ├── career_data.py
+│   ├── skill_engine.py
+│   ├── ai_service.py
+│   ├── requirements.txt
+│   └── .env.example
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── App.jsx
+│   │   └── index.css
+│   ├── package.json
+│   ├── package-lock.json
+│   └── vercel.json
+├── .gitignore
+└── README.md
 ```
 
+## 🚀 Local Installation
 
+### Clone Repository
 
-Activate the virtual environment on Windows:
+```bash
+git clone https://github.com/rajavardhankaipa3/CareerCompassAI.git
+cd CareerCompassAI
+```
 
-
+### Backend Setup
 
 ```powershell
-
-.\\venv\\Scripts\\Activate.ps1
-
-```
-
-
-
-Install dependencies:
-
-
-
-```bash
-
+cd backend
+python -m venv venv
+.\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-
 ```
 
-
-
-Create a `.env` file inside the backend directory:
-
-
+Create a private `.env` file:
 
 ```env
-
-GROQ\_API\_KEY=your\_groq\_api\_key
-
-GROQ\_MODEL=openai/gpt-oss-120b
-
-ALLOWED\_ORIGINS=http://localhost:5173,http://localhost:4173
-
+GROQ_API_KEY=
+GROQ_MODEL=openai/gpt-oss-120b
+ALLOWED_ORIGINS=http://localhost:5173,http://localhost:4173
 ```
 
-
+Add your own Groq API key to the private `.env` file.
 
 Start the backend:
 
-
-
 ```bash
-
 python -m uvicorn main:app --reload --port 8000
-
 ```
 
+### Frontend Setup
 
-
-API documentation: http://localhost:8000/docs
-
-
-
-\### Frontend Setup
-
-
-
-Open a separate terminal:
-
-
+Open another terminal:
 
 ```bash
-
 cd frontend
-
 npm install
-
 ```
 
-
-
-Create a `.env` file inside the frontend directory:
-
-
+Create a `.env` file:
 
 ```env
-
-VITE\_API\_URL=http://127.0.0.1:8000/api
-
+VITE_API_URL=http://127.0.0.1:8000/api
 ```
-
-
 
 Start the frontend:
 
-
-
 ```bash
-
 npm run dev
-
 ```
 
+Open http://localhost:5173
 
+## ☁️ Deployment
 
-Application: http://localhost:5173
+### Backend
 
+- Platform: Render
+- Runtime: Python 3.11
+- Framework: FastAPI
+- Environment variables configured on the hosting platform
 
+### Frontend
 
-\## Production Build
+- Platform: Vercel
+- Framework: React with Vite
+- REST API integration with the deployed Render backend
 
+## 🔐 Security and Privacy
 
+- API keys are stored in backend environment variables.
+- Private environment files are excluded from Git.
+- Cross-origin requests are configured for authorized frontend origins.
+- Assessment results and learning progress are stored locally in the browser.
+- Assessment information is processed by the external AI service during roadmap generation.
 
-```bash
+## 🌟 Innovation
 
-npm run build
+CareerCompass AI combines deterministic skill matching with generative AI to provide structured and personalized career guidance.
 
-npm run preview
+Instead of providing only generic career advice, the platform converts identified skill gaps into weekly learning milestones, practical projects and interview preparation activities.
 
-```
+## 📈 Expected Impact
 
+- Helps students explore suitable technology careers.
+- Improves awareness of required technical skills.
+- Encourages structured, self-paced learning.
+- Supports practical project-based development.
+- Helps fresh graduates prepare for technical interviews.
 
+## ⚠️ Current Limitations
 
-\## Deployment
+- Skill assessment is based on self-reported information.
+- Career requirements are predefined rather than dynamically sourced from job listings.
+- AI-generated recommendations may vary.
+- User authentication and cloud-based progress synchronization are not implemented.
+- Free backend hosting may experience cold-start delays.
+- Roadmap generation depends on Groq API availability and usage limits.
 
+## 🔮 Future Enhancements
 
+- User authentication and database integration
+- AI-powered resume analysis
+- Technical skill verification through assessments
+- Real-time job market analysis
+- AI mock interviews
+- Personalized course recommendations
+- Cross-device progress synchronization
+- Multilingual career guidance
 
-\- Backend: Render (planned)
+## 👨‍💻 Developer
 
-\- Frontend: Vercel (planned)
-
-
-
-Live application and API links will be added after successful deployment.
-
-
-
-\## Security and Privacy
-
-
-
-\- API keys are managed through backend environment variables.
-
-\- Sensitive environment files are excluded from version control.
-
-\- Assessment results and learning progress are stored locally in the browser.
-
-\- Student assessment information is processed by the AI service during roadmap generation.
-
-
-
-\## Current Limitations
-
-
-
-\- Skill assessments are based on self-reported skills.
-
-\- Career match percentages represent skill coverage, not employment probability.
-
-\- AI-generated recommendations may vary.
-
-\- User authentication and cloud-based progress synchronization are not implemented.
-
-\- AI roadmap generation requires an active Groq API connection.
-
-
-
-\## Future Enhancements
-
-
-
-\- User authentication and database integration
-
-\- Resume analysis
-
-\- Technical skill verification through quizzes
-
-\- Job market integration
-
-\- AI mock interviews
-
-\- Personalized course recommendations
-
-\- Cross-device learning progress synchronization
-
-
-
-\## Author
-
-
-
-\*\*Kaipa Venkata Raja Vardhan Reddy\*\*
-
-
+**Kaipa Venkata Raja Vardhan Reddy**
 
 B.Tech — Computer Science and Engineering
 
+GitHub: https://github.com/rajavardhankaipa3
 
+## 🙏 Acknowledgements
 
-\## Acknowledgements
+- Build Your Career AI Hackathon 2026
+- Groq
+- OpenAI
+- React
+- FastAPI
+- Render
+- Vercel
 
+---
 
-
-\- Build Your Career AI Hackathon 2026
-
-\- Groq
-
-\- React
-
-\- FastAPI
-
-\- Recharts
-
-
-
-\---
-
-
-
-\*\*CareerCompass AI — Turning career uncertainty into actionable learning plans.\*\*
-
+**CareerCompass AI — Turning Career Uncertainty into Actionable Learning Plans.**
